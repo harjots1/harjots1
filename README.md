@@ -1,16 +1,33 @@
-## Hi there 👋
+### Hi, I'm Harjot 👋
 
-<!--
-**harjots1/harjots1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Incoming CS student at the University of Maryland, learning to build things from scratch.
 
-Here are some ideas to get you started:
+- 🔭 I'm currently working on: [Text Adventure Game](https://github.com/harjots1/text-adventure-game)
+- 🌱 I'm currently learning: Python, Java, SQL, Git/GitHub and Data structures & Algorithms
+- 💬 Ask me about: Python, Linux and Cybersecurity
+- 📫 How to reach me: harjot2055@gmail.com
+- 📄 Know about my experience: [Resume](#)
+- ⚡ Fun fact: Before writing code, I was optimizing restaurant operations — turns out debugging a kitchen workflow isn't that different from debugging a program
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🔗 Connect with me
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/harjot12/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/harjots1/)
+[![HackerRank](https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/profile/harjots1)
+
+---
+
+### 🛠️ Tech Stack
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/-Java-007396?style=flat-square&logo=openjdk&logoColor=white)
+![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+---
+
+### 📊 GitHub Stats
+![Harjot's GitHub stats](https://github-readme-stats.vercel.app/api?username=harjots1&show_icons=true&theme=default)
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=harjots1)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=harjots1&layout=compact)
