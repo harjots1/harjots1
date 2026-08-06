@@ -18,6 +18,18 @@ Incoming CS student at the University of Maryland, learning to build things from
 
 ---
 
+### 💻 Projects
+
+**Software Engineering**
+- [Text Adventure Game](https://github.com/harjots1/text-adventure-game) — Python CLI game with branching story paths and an inventory system
+
+**Security & Risk Analysis**
+- [Bank Risk Register](https://github.com/harjots1/bank-risk-register) — Risk assessment and prioritization for a simulated bank environment
+- [Data Leak Incident Analysis](https://github.com/harjots1/data-leak-incident-analysis) — NIST SP 800-53 control mapping for a simulated data leak
+- [Incident Handler's Journal](https://github.com/harjots1/incident-handler-journal) — SOC-style incident detection and response exercises
+
+---
+
 ### 🛠️ Tech Stack
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/-Java-007396?style=flat-square&logo=openjdk&logoColor=white)
