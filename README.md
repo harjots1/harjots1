@@ -6,7 +6,7 @@ Incoming CS student at the University of Maryland, learning to build things from
 - 🌱 I'm currently learning: Python, Java, SQL, Git/GitHub and Data structures & Algorithms
 - 💬 Ask me about: Python, Linux and Cybersecurity
 - 📫 How to reach me: harjot2055@gmail.com
-- 📄 Know about my experience: [Resume](#)
+- 📄 Know about my experience: [Resume](https://github.com/harjots1/harjots1/blob/main/Harjot_Singh_Resume%20(1).pdf)
 - ⚡ Fun fact: Before writing code, I was optimizing restaurant operations — turns out debugging a kitchen workflow isn't that different from debugging a program
 
 ---
