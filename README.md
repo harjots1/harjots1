@@ -1,11 +1,11 @@
 ### Hi, I'm Harjot 👋
 
-Incoming CS student at the University of Maryland, learning to build things from scratch.
+Computer Science @ University of Maryland, College Park
 
 - 🔭 I'm currently working on: [Text Adventure Game](https://github.com/harjots1/text-adventure-game)
-- 🌱 I'm currently learning: Python, Java, SQL, Git/GitHub and Data structures & Algorithms
+- 🌱 I'm currently learning: Python, Java, SQL, and Git/Github
 - 💬 Ask me about: Python, Linux and Cybersecurity
-- 📫 How to reach me: harjot2055@gmail.com
+- 📫 How to reach me: hsingh22@terpmail.umd.edu
 - 📄 Know about my experience: [Resume](https://github.com/harjots1/harjots1/blob/main/Harjot_Singh_Resume%20(1).pdf)
 - ⚡ Fun fact: Before writing code, I was optimizing restaurant operations — turns out debugging a kitchen workflow isn't that different from debugging a program
 
@@ -33,7 +33,7 @@ Incoming CS student at the University of Maryland, learning to build things from
 ### 🛠️ Tech Stack
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/-Java-007396?style=flat-square&logo=openjdk&logoColor=white)
-![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![SQL](https://img.shields.io/badge/-SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
 
