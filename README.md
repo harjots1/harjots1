@@ -4,7 +4,6 @@ Computer Science @ University of Maryland, College Park
 
 - 🔭 I'm currently working on: [Text Adventure Game](https://github.com/harjots1/text-adventure-game)
 - 🌱 I'm currently learning: Python, Java, SQL, and Git/Github
-- 💬 Ask me about: Python, Linux and Cybersecurity
 - 📫 How to reach me: hsingh22@terpmail.umd.edu
 - 📄 Know about my experience: [Resume](https://github.com/harjots1/harjots1/blob/main/Harjot_Singh_Resume%20(1).pdf)
 - ⚡ Fun fact: Before writing code, I was optimizing restaurant operations — turns out debugging a kitchen workflow isn't that different from debugging a program
@@ -21,9 +20,10 @@ Computer Science @ University of Maryland, College Park
 ### 💻 Projects
 
 **Software Engineering**
+- *Java Programming Projects — UMD CMSC131* — Java projects developed through coursework, including a palindrome checker, Dice Duel game, access-control program, and base-conversion program
 - [Text Adventure Game](https://github.com/harjots1/text-adventure-game) — Python CLI game with branching story paths and an inventory system
 
-**Security & Risk Analysis**
+**Cybersecurity**
 - [Bank Risk Register](https://github.com/harjots1/bank-risk-register) — Risk assessment and prioritization for a simulated bank environment
 - [Data Leak Incident Analysis](https://github.com/harjots1/data-leak-incident-analysis) — NIST SP 800-53 control mapping for a simulated data leak
 - [Incident Handler's Journal](https://github.com/harjots1/incident-handler-journal) — SOC-style incident detection and response exercises
@@ -33,7 +33,7 @@ Computer Science @ University of Maryland, College Park
 ### 🛠️ Tech Stack
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/-Java-007396?style=flat-square&logo=openjdk&logoColor=white)
-![SQL](https://img.shields.io/badge/-SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![SQL](https://img.shields.io/badge/-SQL-4479A1?style=flat-square)
 ![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
 
