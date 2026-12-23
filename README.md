@@ -20,8 +20,8 @@ Computer Science @ University of Maryland, College Park
 ### 💻 Projects
 
 **Software Engineering**
+- [ServeOS](https://github.com/harjots1/ServeOS) — REST API that records daily sales and expenses for independent restaurants, built with Java 21, Spring Boot, PostgreSQL and Docker, with automated tests *(in development)*
 - *Java Programming Projects — UMD CMSC131* — Java projects developed through coursework, including a palindrome checker, Dice Duel game, access-control program, and base-conversion program
-- [Text Adventure Game](https://github.com/harjots1/text-adventure-game) — Python CLI game with branching story paths and an inventory system
 
 **Cybersecurity**
 - [Bank Risk Register](https://github.com/harjots1/bank-risk-register) — Risk assessment and prioritization for a simulated bank environment
