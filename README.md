@@ -2,10 +2,10 @@
 
 Computer Science @ University of Maryland, College Park
 
-- 🔭 I'm currently working on: [Text Adventure Game](https://github.com/harjots1/text-adventure-game)
+- 🔭 I'm currently working on: [ServeOS](https://github.com/harjots1/ServeOS), a profit tracker for independent restaurants
 - 🌱 I'm currently learning: Python, Java, SQL, and Git/Github
 - 📫 How to reach me: hsingh22@terpmail.umd.edu
-- 📄 Know about my experience: [Resume](https://github.com/harjots1/harjots1/blob/main/Harjot_Singh_Resume%20(1).pdf)
+- 📄 Know about my experience: [Resume](https://github.com/harjots1/harjots1/blob/main/Harjot_Singh_Resume%20Final.pdf)
 - ⚡ Fun fact: Before writing code, I was optimizing restaurant operations — turns out debugging a kitchen workflow isn't that different from debugging a program
 
 ---
